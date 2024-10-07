@@ -1,5 +1,8 @@
 # MetaTemp Mod for Half-Life: Alyx
 ## In-game testing 
+There are a simple maps for Alpha version like this
+![Alyx-test](https://github.com/user-attachments/assets/796f06fc-b9f9-4797-a0fb-a77971bcf6c5)
+
 
 ## Main features
 There are two types of objects in the game: cold & hot. 
